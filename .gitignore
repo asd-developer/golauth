@@ -1,0 +1,23 @@
+# JetBrains IDE settings
+.idea/
+
+# macOS
+.DS_Store
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Go build and test artifacts
+/golauth
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
